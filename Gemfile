@@ -28,7 +28,7 @@ gem "jekyll-sass-converter", "~> 2.2"
 #--------------------------------------------------------
 
 # Minimal Mistakes - https://mmistakes.github.io/minimal-mistakes/
-# gem "minimal-mistakes-jekyll"
+gem "minimal-mistakes-jekyll"
 
 # Hydeout - https://github.com/fongandrew/hydeout
 # gem "jekyll-theme-hydeout"
@@ -45,15 +45,15 @@ gem "jekyll-sass-converter", "~> 2.2"
 
 # Search Engine Optimization metadata.
 # https://github.com/jekyll/jekyll-seo-tag
-# gem "jekyll-seo-tag"
+gem "jekyll-seo-tag"
 
 # Create archive pages for categories, tags, etc.
 # https://github.com/jekyll/jekyll-archives
-# gem "jekyll-archives"
+gem "jekyll-archives"
 
 # GitHub-style emoji support.
 # https://github.com/jekyll/jemoji
-# gem "jemoji"
+gem "jemoji"
 
 # Redirect old URLs after moving or renaming pages.
 # https://github.com/jekyll/jekyll-redirect-from
