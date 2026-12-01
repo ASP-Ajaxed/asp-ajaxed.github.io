@@ -3,28 +3,18 @@ layout: page
 title: About
 ---
 
-<p class="message">
-  Hey there! This page is included as an example. Feel free to customize it for your own use upon downloading. Carry on!
-</p>
+## Do you think ASP is old and not up to date? Hold on...
 
-In the novel, *The Strange Case of Dr. Jeykll and Mr. Hyde*, Mr. Poole is Dr. Jekyll's virtuous and loyal butler. Similarly, Poole is an upstanding and effective butler that helps you build Jekyll themes. It's made by [@mdo](https://twitter.com/mdo).
+The ajaxed library provides you common tools for the development of modern web applications. In addition it offers an unique AJAX technique which can also be used within your existing classic ASP applications. You will be able to create Rich Web Applications with less effort.
 
-There are currently two themes built on Poole:
+> **The magic behind ajaxed:** ajaxed comes with an unique AJAX approach which lets you call server side VBScript code directly from client side. In other words it means that you are able to bind e.g. an <code>click</code> event of a button directly to a server side function.
 
-* [Hyde](http://hyde.getpoole.com)
-* [Lanyon](http://lanyon.getpoole.com)
-
-Learn more and contribute on [GitHub](https://github.com/poole).
-
-## Setup
-
-Some fun facts about the setup of this project include:
-
-* Built for [Jekyll](http://jekyllrb.com)
-* Developed on GitHub and hosted for free on [GitHub Pages](https://pages.github.com)
-* Coded with [Sublime Text 2](http://sublimetext.com), an amazing code editor
-* Designed and developed while listening to music like [Blood Bros Trilogy](https://soundcloud.com/maddecent/sets/blood-bros-series)
-
-Have questions or suggestions? Feel free to [open an issue on GitHub](https://github.com/poole/issues/new) or [ask me on Twitter](https://twitter.com/mdo).
-
-Thanks for reading!
+* Easy installation in less than 3 minutes
+* Short learning curve (about 20 minutes)
+* Uses one of the most popular JavaScript Libraries: Prototype
+* Object Oriented approach
+* Works with Internet Explorer and Mozilla Firefox (the only tested yet)
+* No low level AJAX skills required
+* Includes a complete ASP JSON generator.
+* Additionally it includes a handful of useful server side functions for everyday ASP development
+* Free for use (LGPL license)
