@@ -1,41 +1,48 @@
-# Ignore docs files
-_gh_pages
-_site
-.ruby-version
+# Generated site output
+/_site/
 
-# Numerous always-ignore extensions
-*.diff
-*.err
-*.orig
-*.log
-*.rej
-*.swo
-*.swp
-*.zip
-*.vi
-*~
+# Jekyll caches
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
 
-# OS or Editor folders
+# Asset bundler cache (used by some themes)
+/_asset_bundler_cache/
+
+# Gemfile.lock is intentionally tracked.
+# It ensures consistent builds across local development, GitHub Actions, and Cloudflare Pages deployments.
+
+# Bundler dependencies
+/.bundle/
+
+# Vendor directory (only used if vendorizing gems)
+/vendor/
+
+# Ruby gems
+/*.gem
+
+# Because Mac, latter due to hidden macOS metadata files created on non-Mac file systems
 .DS_Store
 ._*
+
+# Because Windows
 Thumbs.db
-.cache
-.project
-.settings
-.tmproj
-*.esproj
-nbproject
-*.sublime-project
-*.sublime-workspace
-.idea
+Desktop.ini
 
-# Komodo
-*.komodoproject
-.komodotools
+# VS Code: keep shared workspace settings and extension recommendations, Ignore personal/editor-specific files.
+# Add additional shared VS Code settings here as needed.
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/extensions.json
+!/.vscode/ltex.dictionary.en-US.txt
 
-# grunt-html-validation
-validation-status.json
-validation-report.json
+# Node.js tooling (uncomment if using npm packages locally)
+# /node_modules/
+# /npm-debug.log*
 
-# Folders to ignore
-node_modules
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
