@@ -1,32 +1,37 @@
-# Theme Settings
-# https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/#installing-the-theme
-
+# Theme Settings - https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/#installing-the-theme
 # theme                  : "minimal-mistakes-jekyll"
 # remote_theme           : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise", "catppuccin_latte", "catppuccin_mocha"
 
-# Custom vars
+# ASP-Ajaxed Misc Settings
 version                  : 2.1.1
+download                 : "https://github.com/ASP-Ajaxed/asp-ajaxed/tags"
 
-# Site Settings
+# Site Settings and Jekyll Config - https://jekyllrb.com/docs/configuration/
 locale                   : "en-US"
 direction                : # "ltr" (default), "rtl" # set the direction of the page
+
 title                    : "ASP-Ajaxed"
 title_separator          : " | "
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "ASP-Ajaxed"
 description              : "ASP-Ajaxed is an open source, rapid development web library for Classic ASP (VBScript); full AJAX support inclusive."
-url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+
+#url                     : Defined in _config.dev.yml and _config.prod.yml
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "ASP-Ajaxed/asp-ajaxed" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo                     : "/assets/res/ajaxed_logo.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
+
 breadcrumbs              : # true, false (default)
 words_per_minute         : 200
-enable_copy_code_button  : # true, false (default)
+enable_copy_code_button  : true # true, false (default)
+
 copyright                : # "copyright" name, defaults to site.title
 copyright_url            : # "copyright" URL, defaults to site.url
+
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "giscus", "custom"
   disqus:
@@ -56,12 +61,11 @@ comments:
   staticman:
     branch               : # "master"
     endpoint             : # "https://{your Staticman v3 API}/v3/entry/github/"
+
 reCaptcha:
   siteKey                :
   secret                 :
-atom_feed:
-  path                   : # blank (default) uses feed.xml
-  hide                   : # true, false (default)
+
 search                   : # true, false (default)
 search_full_content      : # true, false (default)
 search_provider          : # lunr (default), algolia, google
@@ -75,28 +79,7 @@ algolia:
 google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
-# SEO Related
-google_site_verification :
-bing_site_verification   :
-naver_site_verification  :
-yandex_site_verification :
-baidu_site_verification  :
 
-# Social Sharing
-twitter:
-  username               :
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 : # Open Graph/Twitter default site image
-og_image_alt             : # Alt text for Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
 
 # Analytics
 analytics:
@@ -146,7 +129,7 @@ footer:
       # url:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
+      url: https://github.com/ASP-Ajaxed/asp-ajaxed
     - label: "GitLab"
       icon: "fab fa-fw fa-gitlab"
       # url:
@@ -159,76 +142,230 @@ footer:
   since: "2013"
 
 
+date_format              : "%d %b %Y" # "%d %b %Y %H:%M" if I want to include time later
+timezone                 : America/New_York # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+
+encoding                 : "utf-8"
+markdown_ext             : "markdown,mkdown,mkdn,mkd,md"
+
+show_drafts              : false
+future                   : false
+
+
+# Conversion
+markdown                 : kramdown
+highlighter              : rouge
+lsi                      : false
+excerpt_separator        : <!--more-->
+incremental              : false
+
+
+# Markdown Processing - If GFM, https://kramdown.gettalong.org/quickref.html / https://github.com/kramdown/parser-gfm
+kramdown:
+  auto_ids               : true
+  enable_coderay         : false
+  entity_output          : as_char
+  footnote_nr            : 1
+  hard_wrap              : false
+  input                  : GFM
+  smart_quotes           : lsquo,rsquo,ldquo,rdquo
+  toc_levels             : 1..6
+
+
+# Sass/SCSS - https://github.com/jekyll/jekyll-sass-converter
+sass:
+  sass_dir               : _sass
+  # style: compressed # Defined in _config.dev.yml and _config.prod.yml; https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  quiet_deps             : true
+  silence_deprecations   : ['import']
+
+
+# HTML Compression https://jch.penibelst.de/
+# Put `compress_html: false` in the frontmatter to disable on an individual page/post.
+compress_html:
+  blanklines             : true
+  clippings              : all
+  comments               : all
+  ignore:
+    envs                 : [development]
+  profile                : false
+
+
+# Collections
+collections:
+  pages:
+    output               : true
+    permalink            : /:title:output_ext
+  styleguide:            # Defined in _config.dev.yml and _config.prod.yml, keeping a sensible default just in case
+    output               : false
+
+
+# Defaults
+defaults:
+  # _pages
+  - scope:
+      path               : "_pages"
+      type               : pages
+    values:
+      layout             : pages
+      author_profile     : false
+      author             : AnonJr
+      read_time          : false
+      comments           : false
+      share              : false
+      related            : false
+  # _posts
+  - scope:
+      path               : "_posts"
+      type               : posts
+    values:
+      layout             : single
+      author_profile     : false
+      author             : AnonJr
+      read_time          : true
+      show_date          : true
+      comments           : false
+      share              : true
+      show_taxonomy      : true
+      related            : false
+
+
 # Reading Files
 include:
   - .htaccess
-  - _pages
+#  - _pages - Don't put this here unless you want the directory to be processed twice
 exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - vendor
+  # Environment-specific configuration
+  - _config.dev.yml
+  - _config.prod.yml
+
+  # Build caches
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
   - .sass-cache
-  - assets/js/plugins
-  - assets/js/_main.js
-  - assets/js/vendor
-  - Capfile
-  - CHANGELOG
-  - config
+
+  # Development tooling
+  - .editorconfig
+  - .gitattributes
+  - .github/
+  - .gitignore
+  - .ruby-version
+  - .scripts/
+  - .vscode/
+
+  # Build dependencies
   - Gemfile
-  - Gruntfile.js
-  - gulpfile.js
-  - LICENSE
-  - log
-  - minimal-mistakes-jekyll.gemspec
-  - node_modules
-  - package.json
-  - package-lock.json
-  - Rakefile
-  - README
-  - tmp
-  - /docs # ignore Minimal Mistakes /docs
-  - /test # ignore Minimal Mistakes /test
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+
+  # Repository documentation
+  - LICENSE.md
+  - README.md
+
+  # Deployment
+  - wrangler.toml
 
 
-# Conversion
-markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
+#--------------------------------------------------------
+# Jekyll Plugins
+#--------------------------------------------------------
+
+# Plugins (previously gems:)
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-archives
+  - jekyll-redirect-from
 
 
-# Markdown Processing
-kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
+# Search Engine Optimization metadata - https://github.com/jekyll/jekyll-seo-tag
+twitter:
+  username               : # The site's Twitter handle
+  card                   : # The site's default card type
+
+facebook:
+  username               :
+  app_id                 :
+  publisher              :
+
+og_image                 : # Open Graph/Twitter default site image
+og_image_alt             : # Alt text for Open Graph/Twitter default site image
+
+# For specifying social profiles - https://developers.google.com/structured-data/customize/social-profiles
+social:
+  type                   : # Person or Organization (defaults to Person)
+  name                   : # If the user or organization name differs from the site's name
+  links: # An array of links to social media profiles
+
+google_site_verification :
+bing_site_verification   :
+naver_site_verification  :
+yandex_site_verification :
+baidu_site_verification  :
 
 
-# Sass/SCSS
-sass:
-  sass_dir: _sass
-  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
-  quiet_deps: true
-  silence_deprecations: ['import']
+# Create archive pages for categories, tags, etc. - https://github.com/jekyll/jekyll-archives
+#  Type
+#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
+#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
+#  Path (examples)
+#  - Archive page should exist at path when using Liquid method or you can
+#    expect broken links (especially with breadcrumbs enabled)
+#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
+#  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
+#  - <base_path>/my-awesome-category/index.html ~> path: /
+category_archive:
+  type                   : jekyll-archives
+  path                   : /category/
+tag_archive:
+  type                   : jekyll-archives
+  path                   : /tag/
+
+# https://github.com/jekyll/jekyll-archives
+tag_archive_path         : "/tag/:name"
+jekyll-archives:
+  enabled:
+    - tags
+  layouts:
+    tag                  : tagpage
+  permalinks:
+    tag                  : /tag/:name/
 
 
-# Outputting
-permalink: /:categories/:title/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+# Redirect old URLs after moving or renaming pages - https://github.com/jekyll/jekyll-redirect-from
+redirect_from:
+  json                  : false
+
+
+# Generate sitemap.xml - https://github.com/jekyll/jekyll-sitemap
+# Put `sitemap: false` in the frontmatter to disable on an individual page/post
+
+
+# Generate Atom feeds - https://github.com/jekyll/jekyll-feed
+feed:
+  path                   : # blank (default) uses feed.xml
+  posts_limit            : 15
+  icon                   : # Icon with 1:1 proportions for readers to use for the blog feed (not supported by all readers; often overridden by a favicon or site icon)
+  logo                   : # Logo with 2:1 proportions for readers to use for the blog feed (not supported by all readers)
+#  categories: # Generate feeds for each category, list the categories you'd like feeds for. More options available, see docs.
+#  tags:       # Generate feeds for each tag, list the tags you'd like feeds for. More options available, see docs.
+
+# Minimal Mistakes has some similar settings, but only used by the theme logic - not the plugin.
+atom_feed:
+  path                   : # blank (default) uses feed.xml
+  hide                   : # true, false (default)
+
+
+# GitHub Gist embedding - https://github.com/jekyll/jekyll-gist
+
+
+# Cache rendered include files for faster builds - https://github.com/benbalter/jekyll-include-cache
 
 
 # Pagination with jekyll-paginate
@@ -255,74 +392,3 @@ pagination:
   trail:
     before: 2
     after: 2
-
-
-# Plugins (previously gems:)
-plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jekyll-include-cache
-
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jekyll-include-cache
-
-
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path>/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
-# show_taxonomy: false  # set to false to hide tag/category lists on posts
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
-
-
-# HTML Compression
-# - https://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
-
-
-# Defaults
-defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: # true
-      share: true
-      related: true
-

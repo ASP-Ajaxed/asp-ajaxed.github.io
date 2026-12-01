@@ -28,7 +28,7 @@ gem "jekyll-sass-converter", "~> 2.2"
 #--------------------------------------------------------
 
 # Minimal Mistakes - https://mmistakes.github.io/minimal-mistakes/
-gem "minimal-mistakes-jekyll"
+gem "minimal-mistakes-jekyll" # Has "jekyll-paginate", "jekyll-sitemap", "jekyll-gist", "jekyll-feed", "jekyll-include-cache"
 
 # Hydeout - https://github.com/fongandrew/hydeout
 # gem "jekyll-theme-hydeout"
@@ -53,11 +53,11 @@ gem "jekyll-archives"
 
 # GitHub-style emoji support.
 # https://github.com/jekyll/jemoji
-gem "jemoji"
+# gem "jemoji"
 
 # Redirect old URLs after moving or renaming pages.
 # https://github.com/jekyll/jekyll-redirect-from
-# gem "jekyll-redirect-from"
+gem "jekyll-redirect-from"
 
 
 #--------------------------------------------------------

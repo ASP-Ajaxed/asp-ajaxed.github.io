@@ -1,6 +1,6 @@
 # Variables just for the development environment. These will override the variables in _config.yml when running jekyll serve --config _config.yml,_config.dev.yml
 title                    : "ASP-Ajaxed (Dev)"
-url                      : ""
+url                      : "https://dev.asp-ajaxed.org"
 environment              : development
 
 # Sass/SCSS

@@ -1,6 +1,6 @@
 # Variables just for the prod environment. These will override the variables in _config.yml when running jekyll build --config _config.yml,_config.prod.yml
 title                    : "ASP-Ajaxed"
-url                      : ""
+url                      : "https://www.asp-ajaxed.org"
 environment              : production
 
 # Sass/SCSS
