@@ -4,9 +4,9 @@ main:
     url: /download.html
   - title: "About"
     url: /about.html
-  # - title: "Sample Posts"
+  - title: "API Documentation"
   #   url: /year-archive/
-  # - title: "Sample Collections"
+  - title: "Tips and Tutorials"
   #   url: /collection-archive/
   # - title: "Sitemap"
   #   url: /sitemap/
