@@ -26,7 +26,6 @@
         "powershell",
         "python",
         "ruby",
-        "toml",
-        "yaml"
+        "toml"
     ]
 }
